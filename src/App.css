@@ -1,0 +1,4 @@
+/* Reset conflicting Vite defaults — Bootstrap handles layout */
+#root {
+  width: 100%;
+}

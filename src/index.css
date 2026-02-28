@@ -1,0 +1,6 @@
+/* Let Bootstrap handle all base styling and layout */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
